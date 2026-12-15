@@ -1,0 +1,26 @@
+[
+  {
+    "rollNumber": "101",
+    "name": "Graceton",
+    "totalClasses": 50,
+    "attendedClasses": 42
+  },
+  {
+    "rollNumber": "102",
+    "name": "Pratham",
+    "totalClasses": 50,
+    "attendedClasses": 35
+  },
+  {
+    "rollNumber": "103",
+    "name": "Aarya",
+    "totalClasses": 50,
+    "attendedClasses": 46
+  },
+  {
+    "rollNumber": "104",
+    "name": "Aaralyn",
+    "totalClasses": 50,
+    "attendedClasses": 30
+  }
+]
